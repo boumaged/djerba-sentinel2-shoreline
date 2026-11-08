@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this research code and the associated manuscript; the manuscript is under revision."
+title: "Djerba Sentinel-2 shoreline proxy analysis 2016–2026"
+type: software
+authors:
+  - family-names: Bouchahma
+    given-names: Majed
+  - family-names: Elleuch Ben Ayed
+    given-names: "Nourchène"
+  - family-names: Al-Saleh
+    given-names: "Mohammed I."
+  - family-names: Ghorbel
+    given-names: Achraf
+  - family-names: Al Batainah
+    given-names: Ali
+  - family-names: Ben Hammouda
+    given-names: Sana
